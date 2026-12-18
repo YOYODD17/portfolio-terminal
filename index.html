@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Personnel - Cyberpunk</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-screen">
+        
+        <div id="hero-section" class="screen-content">
+            <div class="top-row">
+                <h1 class="main-title">Connexion établie</h1>
+                <p class="main-text">Connecté au réseau, j'évolue à la frontière du code et du design. Développeur web et webdesigner, je façonne des univers numériques inspirés des esthétiques futuristes et des systèmes visuels contemporains. Chaque projet est une construction structurée, pensée pour être à la fois fonctionnelle et marquante.</p>
+            </div>
+            <div class="bottom-row">
+                <button id="explore-btn" class="accent-link">Explorer le système</button>
+                <div class="status-info">
+                    <span>Système actif</span>
+                    <div class="divider"></div>
+                    <span>Portfolio personnel</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="projects-section" class="screen-content projects-layout" style="display: none;">
+            <div class="projects-sidebar">
+                <div class="sidebar-content">
+                    <p class="uppercase-bold">ARCHIVES PROJETS // ACCÈS AUTORISÉ</p><br>
+                    <p>Les données sont structurées en flux horizontal.</p><br>
+                    <p>Faites défiler pour parcourir les différents modules.<br>Chaque projet appartient à une catégorie spécifique : systèmes web, interfaces visuelles, environnements 3D.</p><br>
+                    <p>Navigation active.</p>
+                </div>
+                <div class="sidebar-footer bottom-row">
+                    <button id="back-to-terminal-from-projects-btn" class="accent-link">Explorer le système</button>
+                    <span class="scroll-hint">scroll →</span>
+                </div>
+            </div>
+
+            <div class="projects-scroll-area" id="horizontal-scroll-container">
+                <div class="project-category">
+                    <div class="category-title">VOLUME CORE</div>
+                    <div class="cards-wrapper">
+                        <div class="project-card">
+                            <img src="img/phare.png" alt="phare">
+                            <div class="card-info">
+                                <p>PROJECT STATUS: COMPLETE<br>TYPE: 3D SCENE<br>FOCUS: LIGHTING</p>
+                                <p class="card-details"><br>> LIGHT CONTROL: ACTIVE<br>> SHADOW SYSTEM: OPTIMIZED<br>> ENVIRONMENT: STABLE</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <img src="img/phot-forêt.png" alt="forêt">
+                            <div class="card-info">
+                                <p>PROJECT STATUS: COMPLETE<br>TYPE: 3D SCENE<br>ENVIRONMENT / NATURE</p>
+                                <p class="card-details"><br>> LIGHT CONTROL: DYNAMIC<br>> VEGETATION SYSTEM: ACTIVE<br>> AMBIENCE: IMMERSIVE<br>> DEPTH RENDER: OPTIMIZED</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-category">
+                    <div class="category-title">INTERFACE DESIGN</div>
+                    <div class="cards-wrapper">
+                        <div class="project-card">
+                            <img src="img/maquette 1.png" alt="Maquette1">
+                            <div class="card-info">
+                                <p>PROJECT STATUS: COMPLETE<br>TYPE: WEB DESIGN<br>FOCUS: IMMERSIVE VISUAL EXPERIENCE</p>
+                                <p class="card-details"><br>> STARFIELD SYSTEM: ACTIVE<br>> PARALLAX ENGINE: ENABLED<br>> VISUAL DEPTH: HIGH<br>> NAVIGATION FLOW: INTUITIVE</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <img src="img/maquette 2.png" alt="Maquette2">
+                            <div class="card-info">
+                                <p>PROJECT STATUS: COMPLETE<br>TYPE: WEB DESIGN<br>FOCUS: VISUAL IDENTITY</p>
+                                <p class="card-details"><br>> UI SYSTEM: CUSTOM BUILT<br>> COLOR PALETTE: CYBERPUNK INSPIRED<br>> BRANDING CORE: ACTIVE<br>> INTERFACE FLOW: SMOOTH</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <img src="img/maquette 3.png" alt="Tournoi Basket">
+                            <div class="card-info">
+                                <p>PROJECT STATUS: COMPLETE<br>TYPE: WEB DESIGN<br>FOCUS: EVENT INTERFACE</p>
+                                <p class="card-details"><br>> CONTEXT: SCHOOL PROJECT<br>> UI STRUCTURE: DYNAMIC<br>> INFORMATION FLOW: CLEAR<br>> VISUAL IDENTITY: SPORTS-ORIENTED<br>> SCORE DISPLAY SYSTEM: ENABLED</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <img src="img/maquette 4.png" alt="Boutique Guitares">
+                            <div class="card-info">
+                                <p>PROJECT STATUS: COMPLETE<br>TYPE: WEB DESIGN<br>FOCUS: E-COMMERCE INTERFACE</p>
+                                <p class="card-details"><br>> CONTEXT: SCHOOL PROJECT<br>> PRODUCT DISPLAY: OPTIMIZED<br>> VISUAL STYLE: DARK / CONTRASTED<br>> NAVIGATION: FLUID<br>> USER EXPERIENCE: STRUCTURED</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <img src="img/maquette 5.png" alt="App Sommeil">
+                            <div class="card-info">
+                                <p>PROJECT STATUS: COMPLETE<br>TYPE: WEB APPLICATION<br>FOCUS: SLEEP MANAGEMENT</p>
+                                <p class="card-details"><br>> USER TRACKING: ACTIVE<br>> TIME CYCLE SYSTEM: ENABLED<br>> INTERFACE: CALM / MINIMAL<br>> DATA DISPLAY: CLEAR<br>> EXPERIENCE: USER-CENTERED</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                </div>
+        </div>
+
+        <div id="about-section" class="screen-content projects-layout" style="display: none;">
+            
+            <div class="projects-sidebar">
+                <div class="sidebar-content" style="height: 100%;">
+                    <p class="about-main-title">DOSSIER<br>CLASSÉ –<br>PROFIL<br>UTILISATEUR</p>
+                </div>
+                <div class="sidebar-footer bottom-row">
+                    <button id="back-to-terminal-from-about-btn" class="accent-link">Explorer le système</button>
+                    <span class="scroll-hint">scroll →</span>
+                </div>
+            </div>
+
+            <div class="projects-scroll-area" id="about-scroll-container">
+                
+                <div class="about-column">
+                    <h2 class="column-title">[ USER FILE LOADED ]</h2>
+                    <div class="info-item"><span class="label">ALIAS:</span><span class="value">YOSIF DIMITROV</span></div>
+                    <div class="info-item"><span class="label">LOCALISATION:</span><span class="value">TOULOUSE, FRANCE</span></div>
+                    <br>
+                    <div class="info-item"><span class="label">STATUT:</span><span class="value">ACTIF</span></div>
+                    <div class="info-item"><span class="label">CLASSE:</span><span class="value">DÉVELOPPEUR WEB / DESIGNER</span></div>
+                    <br>
+                    <div class="info-item"><span class="label">SPÉCIALISATION:</span><span class="value">BACK-END & INTÉGRATION</span></div>
+                    <div class="info-item"><span class="label">NIVEAU:</span><span class="value">EN FORMATION // BUT MMI</span></div>
+                    <br>
+                    <div class="info-item"><span class="label">ÉTAT DU SYSTÈME:</span><span class="value">STABLE</span></div>
+                    <div class="info-item"><span class="label">DISPONIBILITÉ:</span><span class="value">OPÉRATIONNEL</span></div>
+                </div>
+
+                <div class="about-column">
+                    <h2 class="column-title">PRÉSENTATION SYNTHÉTIQUE</h2>
+                    <p>Utilisateur en cours de formation dans le développement web, spécialisé en architecture et conception d’applications.</p><br>
+                    <p>Capable de concevoir des systèmes complets, du back-end à l’interface, avec une approche structurée et orientée performance.</p><br>
+                    <p>Habitué aux environnements exigeants, travail sous pression et adaptation rapide aux contraintes techniques.</p><br>
+                    <p>Apprentissage continu en cours.</p>
+                </div>
+
+                <div class="about-column">
+                    <h2 class="column-title">[ COMPETENCES CORE ]</h2>
+                    <pre class="ascii-block">
+                        HTML / CSS      ██████████ 90%
+                        JAVASCRIPT      ████████░░ 80%
+                        PHP / SQL       ███████░░░ 75%
+                        3D / VISUEL     ██████░░░░ 60%
+
+                        GIT / VERSION   ███████░░░ 70%
+                        UI DESIGN       ███████░░░ 70%
+                    </pre>
+                </div>
+
+                <div class="about-column">
+                    <h2 class="column-title">[ STACK TECHNIQUE ]</h2>
+                    <ul class="dossier-list">
+                        <li>> FRONT-END: HTML5 / CSS3 / JAVASCRIPT</li>
+                        <li>> BACK-END: PHP 8 / SQL (MYSQL)</li>
+                        <li>> ARCHITECTURE: MVC / POO</li>
+                        <li>> OUTILS: GIT / GITHUB / VSCODE / PHPMYADMIN</li>
+                    </ul>
+                </div>
+
+                <div class="about-column">
+                    <h2 class="column-title">[ MODULES DÉTECTÉS ]</h2>
+                    <p class="module-highlight">> EVENT PLATFORM</p>
+                    <ul class="dossier-list sub-list">
+                        <li>TYPE: FULLSTACK</li>
+                        <li>STATUS: STABLE</li>
+                        <li>- Gestion des rôles (admin / utilisateur)</li>
+                        <li>- CRUD complet (événements)</li>
+                        <li>- Architecture MVC</li>
+                    </ul>
+                    <br>
+                    <p class="module-highlight">> TAMAGOTCHI SYSTEM</p>
+                    <ul class="dossier-list sub-list">
+                        <li>TYPE: FRONT-END</li>
+                        <li>STATUS: ACTIVE</li>
+                        <li>- Logique temps réel</li>
+                        <li>- JavaScript orienté objet</li>
+                        <li>- Manipulation DOM dynamique</li>
+                    </ul>
+                </div>
+
+                <div class="about-column">
+                    <h2 class="column-title">[ HISTORIQUE SYSTÈME ]</h2>
+                    <p class="module-highlight">> MCDONALD'S // ÉQUIPIER</p>
+                    <ul class="dossier-list sub-list">
+                        <li>STATUS: COMPLETED</li>
+                        <li>- Travail sous pression</li>
+                        <li>- Gestion du flux</li>
+                        <li>- Adaptabilité élevée</li>
+                    </ul>
+                    <br>
+                    <p class="module-highlight">> MAIRIE DE BALMA // COMMUNICATION</p>
+                    <ul class="dossier-list sub-list">
+                        <li>STATUS: COMPLETED</li>
+                        <li>- Création visuelle</li>
+                        <li>- Gestion réseaux</li>
+                        <li>- Travail en équipe</li>
+                    </ul>
+                </div>
+
+                <div class="about-column">
+                    <h2 class="column-title">[ TRAITS UTILISATEUR ]</h2>
+                    <ul class="dossier-list">
+                        <li>> RIGUEUR: ACTIVE</li>
+                        <li>> ORGANISATION: STABLE</li>
+                        <li>> TRAVAIL ÉQUIPE: OPTIMISÉ</li>
+                        <li>> ADAPTATION: ÉLEVÉE</li>
+                        <li>> AUTONOMIE: EN PROGRESSION</li>
+                    </ul>
+                    <br><br>
+                    <h2 class="column-title">[ LANGUAGE MODULES ]</h2>
+                    <ul class="dossier-list">
+                        <li>> BULGARE: NATIVE</li>
+                        <li>> FRANÇAIS: BILINGUE</li>
+                        <li>> ANGLAIS: TECHNIQUE</li>
+                    </ul>
+                </div>
+
+                <div class="about-column">
+                    <h2 class="column-title">[ EDUCATION DATA ]</h2>
+                    <ul class="dossier-list">
+                        <li class="module-highlight">> BUT MMI</li>
+                        <li>STATUS: EN COURS</li>
+                        <li>SPÉ: DÉVELOPPEMENT WEB</li>
+                    </ul>
+                    <br>
+                    <ul class="dossier-list">
+                        <li class="module-highlight">> BAC STI2D</li>
+                        <li>STATUS: VALIDÉ</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="contact-section" class="screen-content projects-layout" style="display: none;">
+            
+            <div class="projects-sidebar">
+                <div class="sidebar-content" style="height: 100%;">
+                    <p class="about-main-title">PROTOCOLE<br>DE<br>CONTACT</p>
+                </div>
+                <div class="sidebar-footer bottom-row">
+                    <button id="back-to-terminal-from-contact-btn" class="accent-link">Explorer le système</button>
+                </div>
+            </div>
+
+            <div class="projects-scroll-area" id="contact-scroll-container">
+                
+                <div class="about-column">
+                    <h2 class="column-title">[ CANAUX DE LIAISON ]</h2>
+                    <ul class="dossier-list">
+                        <li>> <a href="https://github.com/YOYODD17" class="accent-link" target="_blank">GITHUB_PROFILE</a></li>
+                        <li>> <a href="https://www.linkedin.com/in/yosif-dimitrov-943049336/" class="accent-link" target="_blank">LINKEDIN_NETWORK</a></li>
+                        <li>> <a href="mailto:yosif.dimitrov17@gmail.com" class="accent-link">DIRECT_EMAIL</a></li>
+                    </ul>
+                    <br><br><br>
+                    <h2 class="column-title">[ STATUT CONNEXION ]</h2>
+                    <p class="card-details">
+                        > ENCRYPTAGE: RSA-4096<br>
+                        > SÉCURITÉ: MAXIMALE<br>
+                        > LATENCE: 12ms<br>
+                        > ÉTAT: EN ATTENTE DE DONNÉES...
+                    </p>
+                </div>
+
+                <div class="about-column" style="min-width: 450px;">
+                    <h2 class="column-title">[ TRANSMISSION DE DONNÉES ]</h2>
+                    
+                    <form id="cyber-form" onsubmit="event.preventDefault(); alert('Transmission chiffrée envoyée avec succès au serveur central.');">
+                        
+                        <div class="form-group">
+                            <label for="cyber-name" class="skill-label">IDENTIFIANT_CIBLE (Nom)</label>
+                            <input type="text" id="cyber-name" class="cyber-input" required autocomplete="off" spellcheck="false">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cyber-email" class="skill-label">CANAL_DE_RETOUR (Email)</label>
+                            <input type="email" id="cyber-email" class="cyber-input" required autocomplete="off" spellcheck="false">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cyber-message" class="skill-label">PAYLOAD_DATA (Message)</label>
+                            <textarea id="cyber-message" class="cyber-textarea" rows="5" required spellcheck="false"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="cyber-submit-btn">> INITIER_TRANSMISSION</button>
+                    
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="terminal-section" class="terminal-overlay" style="display: none;">
+            <button id="close-terminal" class="close-btn" aria-label="Fermer le terminal">×</button>
+            <div id="terminal-output" class="terminal-text-area"></div>
+            <div class="terminal-input-line">
+                <span class="prompt">guest@portfolio:~$ </span>
+                <input type="text" id="terminal-input" autofocus autocomplete="off" spellcheck="false">
+                <div class="cursor"></div>
+            </div>  
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

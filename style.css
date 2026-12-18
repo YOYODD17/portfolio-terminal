@@ -1,0 +1,438 @@
+:root {
+    --bg-main: #0a0a0a;
+    --text-white: #ffffff;
+    --text-green: #00ff88;
+    --font-mono: 'JetBrains Mono', monospace;
+    --border-color: #1a1a1a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111;
+    color: var(--text-white);
+    font-family: var(--font-mono);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.main-screen {
+    width: 90%;
+    height: 90%;
+    max-width: 1400px;
+    background-color: var(--bg-main);
+    border-radius: 20px;
+    padding: 60px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.7);
+}
+
+.screen-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    width: 100%;
+}
+
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.main-title {
+    width: 50%;
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 1.1;
+    white-space: pre-line;
+}
+
+.main-text {
+    width: 45%;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #cccccc;
+}
+
+.bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    font-size: 18px;
+    color: var(--text-green);
+    text-transform: lowercase;
+}
+
+button.accent-link {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: var(--font-mono);
+    font-size: 18px;
+    color: var(--text-green);
+    padding: 0;
+    transition: color 0.3s;
+}
+
+button.accent-link:hover {
+    color: var(--text-white);
+}
+
+.status-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-grow: 1;
+    justify-content: flex-end;
+}
+
+.divider {
+    flex-grow: 1;
+    max-width: 300px;
+    height: 1px;
+    background-color: var(--text-green);
+    opacity: 0.5;
+}
+
+.terminal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    color: var(--text-green);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+
+.terminal-text-area {
+    flex-grow: 1;
+    overflow-y: auto;
+    margin-bottom: 20px;
+    white-space: pre-wrap;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.terminal-input-line {
+    display: flex;
+    align-items: center;
+}
+
+.prompt {
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+input#terminal-input {
+    flex-grow: 1;
+    background: none;
+    border: none;
+    color: var(--text-green);
+    font-family: var(--font-mono);
+    font-size: 18px;
+    padding: 0;
+    outline: none;
+}
+
+.cursor {
+    width: 10px;
+    height: 20px;
+    background-color: var(--text-green);
+    animation: blink 1s infinite step-end;
+    margin-left: 2px;
+}
+
+@keyframes blink {
+    80%, 100% {
+        opacity: 0;
+    }
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: none;
+    border: none;
+    color: var(--text-white);
+    font-size: 36px;
+    font-family: var(--font-mono);
+    cursor: pointer;
+    transition: color 0.3s, transform 0.2s;
+    z-index: 20;
+    line-height: 1;
+}
+
+.close-btn:hover {
+    color: var(--text-green);
+    transform: scale(1.1);
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-main);
+    border-left: 1px solid var(--border-color);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333333;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--text-green);
+}
+
+/* Page Projets */
+.projects-layout {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    height: 100%;
+}
+
+.projects-sidebar {
+    width: 30%;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-right: 100px;
+}
+
+.uppercase-bold {
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.scroll-hint {
+    color: var(--text-green);
+}
+
+.projects-scroll-area {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 60px;
+    padding-bottom: 20px;
+    scroll-behavior: smooth;
+}
+
+.project-category {
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    height: 100%;
+    min-width: max-content;
+}
+
+.category-title {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-white);
+    text-align: right;
+    margin-right: 10px;
+    letter-spacing: 2px;
+}
+
+.cards-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.project-card {
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    background-color: #000;
+}
+
+.card-info {
+    margin-top: 15px;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #cccccc;
+}
+
+.card-details {
+    color: #888888;
+}
+
+/* =========================================
+   PAGE ABOUT (AVEC TON CONTENU)
+   ========================================= */
+
+/* Le titre horizontal classique */
+.about-main-title {
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--text-white);
+}
+
+/* Chaque bloc de texte */
+.about-column {
+    display: flex;
+    flex-direction: column;
+    min-width: 320px; /* Taille parfaite pour éviter l'écrasement */
+    max-width: 380px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #cccccc;
+}
+
+.column-title {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: var(--text-green); /* Titres en vert pour plus de contraste */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Styles pour User File (Info de base) */
+.info-item {
+    display: flex;
+    margin-bottom: 5px;
+}
+.info-item .label {
+    width: 150px; /* Plus large pour faire tenir "SPÉCIALISATION:" */
+    color: #888888;
+}
+.info-item .value {
+    flex-grow: 1;
+    color: var(--text-white);
+}
+
+/* Styles pour tes barres de progression ASCII */
+.ascii-block {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--text-green); /* Les barres seront vertes ! */
+    background: none;
+    border: none;
+    overflow: hidden;
+}
+
+/* Listes standards */
+.dossier-list {
+    list-style: none;
+}
+.dossier-list li {
+    margin-bottom: 5px;
+}
+
+/* Sous-titres pour les modules et historiques */
+.module-highlight {
+    color: var(--text-white);
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+.sub-list {
+    margin-left: 15px; /* Décale un peu le contenu en dessous */
+    color: #aaaaaa;
+}
+
+/* =========================================
+   PAGE CONTACT (FORMULAIRE CYBERPUNK)
+   ========================================= */
+
+/* Structure du formulaire */
+.form-group {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Style des champs (Inputs et Textarea) */
+.cyber-input, .cyber-textarea {
+    background-color: rgba(0, 255, 136, 0.23); /* Vert quasi invisible */
+    border: 1px solid var(--border-color);
+    border-bottom: 2px solid #333; /* Ligne du bas sombre par défaut */
+    color: var(--text-green); /* Le texte tapé sera vert ! */
+    font-family: var(--font-mono);
+    font-size: 14px;
+    padding: 12px;
+    outline: none;
+    transition: background-color 0.3s, border-bottom-color 0.3s;
+}
+
+/* Empêche le redimensionnement libre moche de la zone de texte */
+.cyber-textarea {
+    resize: none; 
+}
+
+/* Animation quand on clique dans un champ (Focus) */
+.cyber-input:focus, .cyber-textarea:focus {
+    background-color: rgba(0, 255, 136, 0.1);
+    border-bottom-color: var(--text-green); /* La ligne s'allume en néon */
+}
+
+/* Bouton d'envoi massif */
+.cyber-submit-btn {
+    background-color: var(--text-green);
+    color: black; /* Texte noir sur fond vert pour contraster */
+    border: none;
+    font-family: var(--font-mono);
+    font-size: 14px;
+    font-weight: 700;
+    padding: 15px 25px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-top: 10px;
+    width: 100%; /* Prend toute la largeur */
+    text-align: left; /* Aligné comme une commande terminal */
+}
+
+/* Effet au survol du bouton */
+.cyber-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgb(0, 255, 136); /* Lueur verte */
+}
+
+/* Liens des réseaux sociaux */
+a.accent-link {
+    text-decoration: none;
+}
+a.accent-link:hover {
+    text-decoration: underline;
+}
